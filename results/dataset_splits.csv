@@ -1,0 +1,9 @@
+dataset,split,samples,percentage
+FashionMNIST,members,12000,20.0
+FashionMNIST,nonmembers,12000,20.0
+FashionMNIST,reference,30000,50.0
+FashionMNIST,population,6000,10.0
+CIFAR10,members,10000,20.0
+CIFAR10,nonmembers,10000,20.0
+CIFAR10,reference,25000,50.0
+CIFAR10,population,5000,10.0

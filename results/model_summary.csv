@@ -1,0 +1,5 @@
+dataset,architecture,trainable_parameters,output_shape,device
+FashionMNIST,MLP,535818,"(16, 10)",cuda:0
+FashionMNIST,CNN,619786,"(16, 10)",cuda:0
+CIFAR10,MLP,1707274,"(16, 10)",cuda:0
+CIFAR10,CNN,620362,"(16, 10)",cuda:0

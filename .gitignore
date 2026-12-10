@@ -1,0 +1,12 @@
+data/
+checkpoints/
+research_export/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.tmp
+.venv/
+.DS_Store
+research_artifacts.zip

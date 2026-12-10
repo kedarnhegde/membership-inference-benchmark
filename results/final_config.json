@@ -1,0 +1,42 @@
+{
+    "reference_budgets": [
+        1,
+        2,
+        4,
+        8
+    ],
+    "seeds": [
+        42,
+        123,
+        2026
+    ],
+    "conditions": [
+        {
+            "dataset": "FashionMNIST",
+            "architecture": "CNN",
+            "epochs": 10
+        },
+        {
+            "dataset": "CIFAR10",
+            "architecture": "CNN",
+            "epochs": 10
+        },
+        {
+            "dataset": "CIFAR10",
+            "architecture": "CNN",
+            "epochs": 50
+        },
+        {
+            "dataset": "CIFAR10",
+            "architecture": "MLP",
+            "epochs": 50
+        }
+    ],
+    "rmia_gamma": 2.0,
+    "rmia_a": 0.3,
+    "lira_variance": "global",
+    "implementation_version": 2,
+    "lira_min_reference_models": 2,
+    "rmia_confidence": "softmax",
+    "rmia_population_normalization": "reference_mean"
+}

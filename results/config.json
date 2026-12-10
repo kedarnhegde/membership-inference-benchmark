@@ -1,0 +1,29 @@
+{
+    "seed": 42,
+    "datasets": [
+        "FashionMNIST",
+        "CIFAR10"
+    ],
+    "reference_budgets": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+    ],
+    "experiment_seeds": [
+        42,
+        123,
+        2026
+    ],
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "pilot_epochs": 10,
+    "pilot_reference_models": 4,
+    "fpr_thresholds": [
+        0.001,
+        0.01,
+        0.05
+    ]
+}
